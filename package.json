@@ -1,0 +1,9 @@
+{
+    "name": "neptune-vision",
+    "version": "1.0.0",
+    "scripts": {
+        "dev": "cd web_app && npm run dev",
+        "start": "cd web_app && npm run start",
+        "build": "cd web_app && npm run build"
+    }
+}

@@ -1,0 +1,29 @@
+torch
+torchvision
+torchaudio
+ultralytics
+opencv-python
+numpy
+scipy
+lapx
+# Re-ID dependencies
+gdown
+yacs
+tb-nightly
+h5py
+scikit-learn
+python-dotenv
+# API
+fastapi
+uvicorn[standard]
+httpx
+supabase
+websockets
+pytest
+# Re-ID dependencies
+gdown
+yacs
+tb-nightly
+h5py
+scikit-learn
+python-dotenv
